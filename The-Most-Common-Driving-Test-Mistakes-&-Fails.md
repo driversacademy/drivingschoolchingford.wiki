@@ -1,4 +1,4 @@
-Many of the chances for beginners to fail in [driving test in Chingford, UK](https://medium.com/@learndriving2024/practical-driving-test-passed-in-chingford-uk-8d832f9c96fd) in first, second chance. On the analysis of number of test conducted across the country, there is max 50% to 60% failed result got.  Here we discuss some common mistakes that are might be occur from the students. Students can keep these mistakes in mind and try to prevent them in their road test.
+Many of the chances for beginners to fail in [driving test in Chingford, UK](https://prodriversacademy.com/driving-license-page-2/) in first, second chance. On the analysis of number of test conducted across the country, there is max 50% to 60% failed result got.  Here we discuss some common mistakes that are might be occur from the students. Students can keep these mistakes in mind and try to prevent them in their road test.
 
 Don't Wear Seatbelt:
 Wear the Seatbelt is the first step when you enter your Car or any vehicle. 70% Students do this mistake when go for driving test in Chingford, UK due to fear, anxiety, and nervousness. Wearing seatbelt is the basic step in driving test otherwise it could be the reason of failure test. So Feel relax, and remember all things which are basic step for driving. In UK, Your driving instructor always instructs you to wear seat belt first.
@@ -6,7 +6,7 @@ Wear the Seatbelt is the first step when you enter your Car or any vehicle. 70% 
 Fast Driving:
 You should need to check the command on you speed when you go for driving test. High speed driving is the next reason to fail in driving test. At the test time, most of the students get nervous, and give up high speed in vehicle.
 Keep Eye on Stop Sign
-Keep practice to stop your vehicle at stop sign. Press your legs on break when you stop at sign. Your vehicle should stop fully at stop sign. In each [driving lessons](https://prodriversacademy.co.uk/driving-lesson-services-chingford.aspx), instructors teach their students the importance of spot sign.
+Keep practice to stop your vehicle at stop sign. Press your legs on break when you stop at sign. Your vehicle should stop fully at stop sign. In each [driving lessons](https://prodriversacademy.com/driving-lessons-in-chingford/), instructors teach their students the importance of spot sign.
 Improper braking is harsh
 To stop vehicle when needed is important part of road driving test which is done by stamp of foot The improper way is harsh braking, also known as hard braking, refers to the sudden and forceful application of a vehicle's brakes. To best practice to apply brake is, increase brake speed slowly and consistently first, As you are at little bit distance from your destination, gradually increase brake speed according to distance.
 Be short of Vehicle Control: 
@@ -22,4 +22,4 @@ To open your mind at four way stops is very necessary. What are all around your 
 
 That’s End
 
-So are you student, and doing preparation of driving test to get your driving license in UK. You need a experienced guidance in reputed driving school. Best driving school gives you systematic guidance to improve your skills and clear exam early. Join [Pro Drivers Academy: Best Driving School in Chingford, London](https://prodriversacademy.co.uk/)
+So are you student, and doing preparation of driving test to get your driving license in UK. You need a experienced guidance in reputed driving school. Best driving school gives you systematic guidance to improve your skills and clear exam early. Join [Pro Drivers Academy: Best Driving School in Chingford, London](https://prodriversacademy.com)
